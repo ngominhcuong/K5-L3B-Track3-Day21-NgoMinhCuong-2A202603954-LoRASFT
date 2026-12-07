@@ -1,0 +1,38 @@
+{
+ "track": "free",
+ "data": "data/custom/text_json.jsonl",
+ "split": {
+  "train": 1695,
+  "dev": 305,
+  "dir": "data/custom",
+  "by": "group"
+ },
+ "mask": "last",
+ "examples": 1695,
+ "rows": 1695,
+ "tokens": {
+  "n": 1695,
+  "p50": 194,
+  "p95": 262,
+  "max": 436
+ },
+ "supervised_share": 0.3145,
+ "skipped": 0,
+ "bench": {
+  "spec": "data/custom/dev.jsonl",
+  "items": 305,
+  "scorers": [
+   "json"
+  ],
+  "episode": false
+ },
+ "overlap": {
+  "items": 305,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ },
+ "row_shown": "tj-0006",
+ "supervised_text": "{\"service\": \"frontend\", \"version\": \"2.3.1\", \"environment\": \"staging\", \"deployed_by\": \"John Doe\", \"timestamp\": \"2023-06-05T14:00:00Z\", \"status\": \"success\", \"changes\": [\"No changes specified\"]}<|im_end|>"
+}

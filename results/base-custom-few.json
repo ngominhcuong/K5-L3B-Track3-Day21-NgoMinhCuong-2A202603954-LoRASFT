@@ -1,0 +1,1476 @@
+{
+ "contract": "custom",
+ "bench": "data/custom/dev.jsonl",
+ "mode": "few",
+ "model": "Qwen/Qwen3-0.6B",
+ "backend": "hf",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 50,
+ "task_ids": [
+  "tj-0001",
+  "tj-0002",
+  "tj-0003",
+  "tj-0004",
+  "tj-0005",
+  "tj-0021",
+  "tj-0022",
+  "tj-0023",
+  "tj-0024",
+  "tj-0025",
+  "tj-0073",
+  "tj-0074",
+  "tj-0075",
+  "tj-0076",
+  "tj-0077",
+  "tj-0133",
+  "tj-0134",
+  "tj-0135",
+  "tj-0136",
+  "tj-0137",
+  "tj-0243",
+  "tj-0244",
+  "tj-0245",
+  "tj-0246",
+  "tj-0247",
+  "tj-0248",
+  "tj-0249",
+  "tj-0250",
+  "tj-0251",
+  "tj-0252",
+  "tj-0258",
+  "tj-0259",
+  "tj-0260",
+  "tj-0261",
+  "tj-0262",
+  "tj-0328",
+  "tj-0329",
+  "tj-0330",
+  "tj-0331",
+  "tj-0332",
+  "tj-0333",
+  "tj-0334",
+  "tj-0335",
+  "tj-0336",
+  "tj-0337",
+  "tj-0353",
+  "tj-0354",
+  "tj-0355",
+  "tj-0356",
+  "tj-0357"
+ ],
+ "pass1": 0.1267,
+ "pass_k": 0.12,
+ "mean_score": 0.1267,
+ "format": null,
+ "prompt_tokens_per_call": 707,
+ "tokens_per_solved": 6051,
+ "wall_s": 94.9,
+ "per_task": {
+  "tj-0001": 0,
+  "tj-0002": 0,
+  "tj-0003": 0,
+  "tj-0004": 0,
+  "tj-0005": 0,
+  "tj-0021": 0,
+  "tj-0022": 0,
+  "tj-0023": 0,
+  "tj-0024": 0,
+  "tj-0025": 0,
+  "tj-0073": 0,
+  "tj-0074": 0,
+  "tj-0075": 0,
+  "tj-0076": 0,
+  "tj-0077": 0,
+  "tj-0133": 0,
+  "tj-0134": 0,
+  "tj-0135": 0,
+  "tj-0136": 0,
+  "tj-0137": 0,
+  "tj-0243": 0,
+  "tj-0244": 0,
+  "tj-0245": 0,
+  "tj-0246": 0,
+  "tj-0247": 0,
+  "tj-0248": 0,
+  "tj-0249": 0,
+  "tj-0250": 0,
+  "tj-0251": 0,
+  "tj-0252": 0,
+  "tj-0258": 0,
+  "tj-0259": 0,
+  "tj-0260": 0,
+  "tj-0261": 0,
+  "tj-0262": 0,
+  "tj-0328": 1,
+  "tj-0329": 0,
+  "tj-0330": 3,
+  "tj-0331": 3,
+  "tj-0332": 3,
+  "tj-0333": 0,
+  "tj-0334": 0,
+  "tj-0335": 0,
+  "tj-0336": 3,
+  "tj-0337": 0,
+  "tj-0353": 0,
+  "tj-0354": 0,
+  "tj-0355": 3,
+  "tj-0356": 3,
+  "tj-0357": 0
+ },
+ "n_shots": 4,
+ "trials": [
+  {
+   "task_id": "tj-0001",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 737,
+   "completion_tokens": 73,
+   "answer": "{\"title\": \"Invalid user\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"I get this message 'Invalid user' when trying to log in using my account details which are correct.\"], \"expected\": \"valid user\", \"actual\": \"invalid user\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0001",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 737,
+   "completion_tokens": 73,
+   "answer": "{\"title\": \"Invalid user\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"I get this message 'Invalid user' when trying to log in using my account details which are correct.\"], \"expected\": \"Valid user\", \"actual\": \"Invalid user\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0001",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 737,
+   "completion_tokens": 74,
+   "answer": "{\"title\": \"Invalid user\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"I get this message 'Invalid user' when trying to log in using my account details which are correct\"], \"expected\": \"User exists\", \"actual\": \"User does not exist\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0002",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 83,
+   "answer": "{\"title\": \"App crashes after update\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"My app crashes every time I try to open it after updating. It says 'App not found'\"], \"expected\": \"App works normally\", \"actual\": \"App crashes and shows 'App not found' message\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0002",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 106,
+   "answer": "{\"title\": \"My app crashes every time I try to open it after updating. It says 'App not found' and I have no idea why it's happening.\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"My app crashes every time I try to open it after updating. It says 'App not found'\"], \"expected\": \"App is running\", \"actual\": \"App crashes and says 'App not found'\", \"environment\": null, \"date\": null"
+  },
+  {
+   "task_id": "tj-0002",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 77,
+   "answer": "{\"title\": \"App crashes after update\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"My app crashes every time I try to open it after updating. It says 'App not found'\"], \"expected\": \"App works normally\", \"actual\": \"App crashes after update\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0003",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 731,
+   "completion_tokens": 70,
+   "answer": "{\"title\": \"Not compatible with the software\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"I just got this new computer and installed your software\"], \"expected\": \"Works\", \"actual\": \"Pop-up appears\", \"environment\": \"Windows 10 Pro\", \"date\": null}"
+  },
+  {
+   "task_id": "tj-0003",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 731,
+   "completion_tokens": 95,
+   "answer": "{\"title\": \"Not compatible with software\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"I just got this new computer and installed your software. When I try to run it, there's a pop-up that says 'Not compatible'.\"], \"expected\": \"Windows 10 Pro\", \"actual\": \"Windows 10 Pro\", \"environment\": \"Windows 10 Pro\", \"date\": null}"
+  },
+  {
+   "task_id": "tj-0003",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 731,
+   "completion_tokens": 75,
+   "answer": "{\"title\": \"Not compatible with software\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"I just got this new computer and installed your software\"], \"expected\": \"Windows 10 Pro\", \"actual\": \"Windows 10 Pro\", \"environment\": \"Windows 10 Pro\", \"date\": null}"
+  },
+  {
+   "task_id": "tj-0004",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 78,
+   "answer": "{\"title\": \"Bug in game saving functionality\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"My game crashes when I attempt to save after completing level 5. It worked before and now it's not.\"], \"expected\": \"No crash\", \"actual\": \"Crash\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0004",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 89,
+   "answer": "{\"title\": \"Bug in game saving functionality\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"My game crashes when I attempt to save after completing level 5. It worked before and now it's not.\"], \"expected\": \"The game should save correctly\", \"actual\": \"The game crashes when saving after completing level 5\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0004",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 77,
+   "answer": "{\"title\": \"Bug in saving functionality\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"My game crashes when I attempt to save after completing level 5. It worked before and now it's not.\"], \"expected\": \"No crash\", \"actual\": \"Crash\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0005",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 96,
+   "answer": "{\"title\": \"Error 404\", \"reporter\": null, \"severity\": \"critical\", \"steps_to_reproduce\": [\"This error is annoying: 'Error 404' when I try to browse to any webpage on the intranet. It's happened twice in a week now and it's disrupting my work.\"], \"expected\": \"Works\", \"actual\": \"Does not work\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0005",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 74,
+   "answer": "{\"title\": \"Error 404 on intranet\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"This error occurs when browsing to any webpage on the intranet\"], \"expected\": \"success\", \"actual\": \"error 404\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0005",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 98,
+   "answer": "{\"title\": \"Error 404\", \"reporter\": null, \"severity\": \"high\", \"steps_to_reproduce\": [\"This error is annoying: 'Error 404' when I try to browse to any webpage on the intranet. It's happened twice in a week now and it's disrupting my work.\"], \"expected\": \"none\", \"actual\": \"error 404\", \"environment\": null, \"date\": null}"
+  },
+  {
+   "task_id": "tj-0021",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Apple\", \"brand\": null, \"price\": 999, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0021",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Apple\", \"brand\": null, \"price\": 999, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0021",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Apple\", \"brand\": null, \"price\": 999, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0022",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 698,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Canon\", \"brand\": null, \"price\": 250, \"currency\": \"€\", \"category\": \"printers\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0022",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 698,
+   "completion_tokens": 48,
+   "answer": "{\"name\": \"Canon\", \"brand\": null, \"price\": 250, \"currency\": \"€\", \"category\": \"printer\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0022",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 698,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Canon\", \"brand\": null, \"price\": 250, \"currency\": \"€\", \"category\": \"printers\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0023",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 48,
+   "answer": "{\"name\": \"Lego blocks\", \"brand\": null, \"price\": null, \"currency\": \"USD\", \"category\": \"collectibles\", \"sku\": null, \"in_stock\": false, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0023",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 48,
+   "answer": "{\"name\": \"Lego blocks\", \"brand\": null, \"price\": null, \"currency\": \"USD\", \"category\": \"household\", \"sku\": null, \"in_stock\": false, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0023",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 48,
+   "answer": "{\"name\": \"Lego blocks\", \"brand\": null, \"price\": null, \"currency\": \"USD\", \"category\": \"household\", \"sku\": null, \"in_stock\": false, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0024",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 53,
+   "answer": "{\"name\": \"Selling my old Nintendo Switch\", \"brand\": null, \"price\": 300, \"currency\": \"USD\", \"category\": \"electronics\", \"sku\": null, \"in_stock\": false, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0024",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 53,
+   "answer": "{\"name\": \"Selling my old Nintendo Switch\", \"brand\": null, \"price\": 300, \"currency\": \"USD\", \"category\": \"electronics\", \"sku\": null, \"in_stock\": false, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0024",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 53,
+   "answer": "{\"name\": \"Selling my old Nintendo Switch\", \"brand\": null, \"price\": 300, \"currency\": \"USD\", \"category\": \"electronics\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0025",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Samsung\", \"brand\": null, \"price\": 1200, \"currency\": \"USD\", \"category\": \"TV\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0025",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 48,
+   "answer": "{\"name\": \"Samsung\", \"brand\": null, \"price\": 1200, \"currency\": \"USD\", \"category\": null, \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0025",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 49,
+   "answer": "{\"name\": \"Samsung\", \"brand\": null, \"price\": 1200, \"currency\": \"USD\", \"category\": \"TV\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0073",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 60,
+   "answer": "{\"tracking_number\": \"123456789US\", \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": \"New York\", \"destination\": \"Boston\", \"status\": \"Out for delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0073",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"123456789US\", \"carrier\": \"FedEx\", \"sender\": null, \"receiver\": \"Boston\", \"origin\": \"New York\", \"destination\": \"Boston\", \"status\": \"Out for delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0073",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 60,
+   "answer": "{\"tracking_number\": \"123456789US\", \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": \"New York\", \"destination\": \"Boston\", \"status\": \"Out for delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0074",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 723,
+   "completion_tokens": 65,
+   "answer": "{\"tracking_number\": \"ABC123456789012\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"John Doe\", \"origin\": \"Austin, TX\", \"destination\": \"New York\", \"status\": \"sent\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0074",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 723,
+   "completion_tokens": 65,
+   "answer": "{\"tracking_number\": \"ABC123456789012\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"John Doe\", \"origin\": \"Austin, TX\", \"destination\": \"New York\", \"status\": \"sent\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0074",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 723,
+   "completion_tokens": 64,
+   "answer": "{\"tracking_number\": \"ABC123456789012\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"John Doe\", \"origin\": \"Austin, TX\", \"destination\": \"New York\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0075",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"987654321UK\", \"carrier\": \"DHL\", \"sender\": \"Acme Corp.\", \"receiver\": \"Paris\", \"origin\": \"London\", \"destination\": \"Paris\", \"status\": \"tracked\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0075",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 63,
+   "answer": "{\"tracking_number\": \"987654321UK\", \"carrier\": \"DHL\", \"sender\": \"Acme Corp.\", \"receiver\": \"Paris\", \"origin\": \"London\", \"destination\": \"Paris\", \"status\": \"tracked\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0075",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 706,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"987654321UK\", \"carrier\": \"DHL\", \"sender\": \"Acme Corp.\", \"receiver\": \"Paris\", \"origin\": \"London\", \"destination\": \"Paris\", \"status\": \"tracked\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0076",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 695,
+   "completion_tokens": 49,
+   "answer": "{\"tracking_number\": null, \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": null, \"destination\": \"123 Elm St.\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0076",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 695,
+   "completion_tokens": 49,
+   "answer": "{\"tracking_number\": null, \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": null, \"destination\": \"123 Elm St.\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0076",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 695,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": null, \"carrier\": null, \"sender\": null, \"receiver\": \"123 Elm St., Boston\", \"origin\": null, \"destination\": \"Boston\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0077",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 68,
+   "answer": "{\"tracking_number\": \"456789012US\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"LA\", \"destination\": \"Chicago\", \"status\": \"In transit\", \"estimated_delivery\": \"2023-10-10\"}"
+  },
+  {
+   "task_id": "tj-0077",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 68,
+   "answer": "{\"tracking_number\": \"456789012US\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"LA\", \"destination\": \"Chicago\", \"status\": \"In transit\", \"estimated_delivery\": \"2023-10-10\"}"
+  },
+  {
+   "task_id": "tj-0077",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 68,
+   "answer": "{\"tracking_number\": \"456789012US\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"LA\", \"destination\": \"Chicago\", \"status\": \"In transit\", \"estimated_delivery\": \"2023-10-10\"}"
+  },
+  {
+   "task_id": "tj-0133",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 64,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"FedEX\", \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"New York\", \"destination\": \"Chicago\", \"status\": \"Out for Delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0133",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 64,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"FedEX\", \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"New York\", \"destination\": \"Chicago\", \"status\": \"Out for Delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0133",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 64,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"FedEX\", \"sender\": null, \"receiver\": \"Chicago\", \"origin\": \"New York\", \"destination\": \"Chicago\", \"status\": \"Out for Delivery\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0134",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane\", \"origin\": null, \"destination\": \"Mike\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0134",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane\", \"origin\": null, \"destination\": \"Mike\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0134",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane\", \"origin\": null, \"destination\": \"Mike\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0135",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 60,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"LA\", \"destination\": \"Miami\", \"status\": \"shipped\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0135",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 61,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"LA\", \"destination\": \"Miami\", \"status\": \"shipped\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0135",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 716,
+   "completion_tokens": 60,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"LA\", \"destination\": \"Miami\", \"status\": \"shipped\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0136",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 63,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": null, \"destination\": \"LA\", \"status\": \"trying to get it rerouted\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0136",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 63,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": null, \"destination\": \"LA\", \"status\": \"trying to get it rerouted\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0136",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 715,
+   "completion_tokens": 63,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": null, \"sender\": null, \"receiver\": \"Chicago\", \"origin\": null, \"destination\": \"LA\", \"status\": \"Trying to get it rerouted\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0137",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 717,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"Los Angeles\", \"destination\": \"Miami\", \"status\": \"in transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0137",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 717,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"Los Angeles\", \"destination\": \"Miami\", \"status\": \"in transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0137",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 717,
+   "completion_tokens": 62,
+   "answer": "{\"tracking_number\": \"1Z987456320XX\", \"carrier\": \"UPS\", \"sender\": null, \"receiver\": \"Miami\", \"origin\": \"Los Angeles\", \"destination\": \"Miami\", \"status\": \"in transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0243",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 43,
+   "answer": "{\"name\": \"Looking for a new challenge in digital marketing\", \"email\": null, \"phone\": null, \"skills\": [\"SEO\", \"social media\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0243",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 43,
+   "answer": "{\"name\": \"Looking for a new challenge in digital marketing\", \"email\": null, \"phone\": null, \"skills\": [\"SEO\", \"social media\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0243",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 43,
+   "answer": "{\"name\": \"Looking for a new challenge in digital marketing\", \"email\": null, \"phone\": null, \"skills\": [\"SEO\", \"Social media\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0244",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 65,
+   "answer": "{\"name\": \"Worked for ABC Corp\", \"email\": null, \"phone\": null, \"skills\": [\"Data Analyst\", \"Tableau\", \"PowerBI\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Data Analyst\", \"years\": 11}],\"education\": null}"
+  },
+  {
+   "task_id": "tj-0244",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 65,
+   "answer": "{\"name\": \"Worked for ABC Corp\", \"email\": null, \"phone\": null, \"skills\": [\"Data Analyst\", \"Tableau\", \"PowerBI\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Data Analyst\", \"years\": 10}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0244",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 65,
+   "answer": "{\"name\": \"Worked for ABC Corp\", \"email\": null, \"phone\": null, \"skills\": [\"Data Analyst\", \"Tableau\", \"PowerBI\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Data Analyst\", \"years\": 10}],\"education\": null}"
+  },
+  {
+   "task_id": "tj-0245",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 63,
+   "answer": "{\"name\": \"john.doe@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"graphic design\", \"branding\", \"UI/UX design\"], \"experience\": [{\"company\": \"None\", \"role\": \"None\", \"years\": null}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0245",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 62,
+   "answer": "{\"name\": \"john.doe@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"graphic design\", \"branding\", \"UI/UX\"], \"experience\": [{\"company\": \"None\", \"role\": \"None\", \"years\": null}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0245",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 713,
+   "completion_tokens": 63,
+   "answer": "{\"name\": \"john.doe@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"graphic design\", \"branding\", \"UI/UX design\"], \"experience\": [{\"company\": \"None\", \"role\": \"None\", \"years\": null}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0246",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 70,
+   "answer": "{\"name\": \"Education: B.S. in Computer Science from MIT 2014-2018.\", \"email\": null, \"phone\": null, \"skills\": [\"Computer Science\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Software Engineer\", \"years\": 4}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0246",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 70,
+   "answer": "{\"name\": \"Education: B.S. in Computer Science from MIT 2014-2018\", \"email\": null, \"phone\": null, \"skills\": [\"Computer Science\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Software Engineer\", \"years\": 4}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0246",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 71,
+   "answer": "{\"name\": \"Education: B.S. in Computer Science from MIT 2014-2018.\", \"email\": null, \"phone\": null, \"skills\": [\"Computer Science\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Software Engineer\", \"years\": 4}], \"education\": \"MIT\"}"
+  },
+  {
+   "task_id": "tj-0247",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 57,
+   "answer": "{\"name\": \"notforpublic@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"landscape\", \"portrait\"], \"experience\": [{\"company\": \"unknown\", \"role\": \"freelance\", \"years\": null}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0247",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 60,
+   "answer": "{\"name\": \"notforpublic@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"landscape\", \"portrait\"], \"experience\": [{\"company\": \"unknown\", \"role\": \"freelance photographer\", \"years\": 15}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0247",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 709,
+   "completion_tokens": 59,
+   "answer": "{\"name\": \"notforpublic@example.com\", \"email\": null, \"phone\": null, \"skills\": [\"landscape\", \"portrait\"], \"experience\": [{\"company\": \"None\", \"role\": \"Freelancer\", \"years\": 15}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0248",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 693,
+   "completion_tokens": 56,
+   "answer": "{\"name\": \"Brand New Samsung Galaxy A51\", \"brand\": \"Samsung\", \"price\": 299, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0248",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 693,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Brand New Samsung Galaxy A51\", \"brand\": null, \"price\": 299, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0248",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 693,
+   "completion_tokens": 59,
+   "answer": "{\"name\": \"Brand New Samsung Galaxy A51\", \"brand\": \"Samsung\", \"price\": 299, \"currency\": \"USD\", \"category\": \"smartphone\", \"sku\": \"A51\", \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0249",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 57,
+   "answer": "{\"name\": \"ASUS TUF Gaming Laptop\", \"brand\": null, \"price\": 849.99, \"currency\": \"USD\", \"category\": \"laptop\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0249",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 57,
+   "answer": "{\"name\": \"ASUS TUF Gaming Laptop\", \"brand\": null, \"price\": 849.99, \"currency\": \"USD\", \"category\": \"laptop\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0249",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 57,
+   "answer": "{\"name\": \"ASUS TUF Gaming Laptop\", \"brand\": null, \"price\": 849.99, \"currency\": \"USD\", \"category\": \"laptop\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0250",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 56,
+   "answer": "{\"name\": \"iPhone 13 Pro Max\", \"brand\": null, \"price\": 999.99, \"currency\": \"CAD\", \"category\": \"phones\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0250",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 58,
+   "answer": "{\"name\": \"iPhone 13 Pro Max\", \"brand\": \"iPhone\", \"price\": 999.99, \"currency\": \"CAD\", \"category\": \"smartphone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0250",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 57,
+   "answer": "{\"name\": \"iPhone 13 Pro Max\", \"brand\": \"iPhone\", \"price\": 999.99, \"currency\": \"CAD\", \"category\": \"phone\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0251",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Sony PlayStation 5\", \"brand\": null, \"price\": 499.99, \"currency\": \"USD\", \"category\": \"video games\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0251",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Sony PlayStation 5\", \"brand\": null, \"price\": 499.99, \"currency\": \"USD\", \"category\": \"video gaming\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0251",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 694,
+   "completion_tokens": 54,
+   "answer": "{\"name\": \"Sony PlayStation 5\", \"brand\": null, \"price\": 499.99, \"currency\": \"USD\", \"category\": \"electronics\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0252",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Nikon D850 Camera\", \"brand\": null, \"price\": 3250, \"currency\": \"EUR\", \"category\": \"camera\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0252",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Nikon D850 Camera\", \"brand\": null, \"price\": 3250, \"currency\": \"EUR\", \"category\": \"camera\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0252",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 55,
+   "answer": "{\"name\": \"Nikon D850 Camera\", \"brand\": null, \"price\": 3250, \"currency\": \"EUR\", \"category\": \"camera\", \"sku\": null, \"in_stock\": true, \"rating\": null}"
+  },
+  {
+   "task_id": "tj-0258",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 52,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"wrong item\", \"reason\": \"receiving the wrong item\", \"requested_by\": \"Customer Service\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0258",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 52,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"wrong item\", \"reason\": \"receiving the wrong item\", \"requested_by\": \"Customer Service\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0258",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 52,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"wrong item\", \"reason\": \"receiving the wrong item\", \"requested_by\": \"Customer Service\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0259",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 699,
+   "completion_tokens": 48,
+   "answer": "{\"order_id\": \"AB123456789\", \"item\": \"laptop\", \"reason\": \"return\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0259",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 699,
+   "completion_tokens": 57,
+   "answer": "{\"order_id\": \"AB123456789\", \"item\": \"laptop\", \"reason\": \"return of laptop because it doesn't work as expected\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0259",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 699,
+   "completion_tokens": 50,
+   "answer": "{\"order_id\": \"AB123456789\", \"item\": \"laptop\", \"reason\": \"return of laptop\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0260",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 55,
+   "answer": "{\"order_id\": \"00123456789\", \"item\": \"camera lens\", \"reason\": \"faulty and doesn't focus properly\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0260",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 55,
+   "answer": "{\"order_id\": \"00123456789\", \"item\": \"camera lens\", \"reason\": \"faulty and doesn't focus properly\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0260",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 702,
+   "completion_tokens": 55,
+   "answer": "{\"order_id\": \"00123456789\", \"item\": \"camera lens\", \"reason\": \"faulty and doesn't focus properly\", \"requested_by\": \"user\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0261",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 60,
+   "answer": "{\"order_id\": \"D123456789\", \"item\": \"keyboard\", \"reason\": \"damaged during shipping\", \"requested_by\": \"unknown\", \"date\": \"2023-01-15\", \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0261",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 60,
+   "answer": "{\"order_id\": \"D123456789\", \"item\": \"keyboard\", \"reason\": \"due to damage during shipping\", \"requested_by\": null, \"date\": \"2023-01-15\", \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0261",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 704,
+   "completion_tokens": 62,
+   "answer": "{\"order_id\": \"D123456789\", \"item\": \"keyboard\", \"reason\": \"due to it being damaged during shipping\", \"requested_by\": null, \"date\": \"2023-01-15\", \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0262",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 58,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"Item not received within the agreed timeframe\", \"reason\": \"Item not received within the agreed timeframe\", \"requested_by\": \"Customer\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0262",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 57,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"Item not received within the agreed timeframe\", \"reason\": \"Item not received within the agreed timeframe\", \"requested_by\": null, \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0262",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 692,
+   "completion_tokens": 58,
+   "answer": "{\"order_id\": \"123456789\", \"item\": \"Item not received within the agreed timeframe\", \"reason\": \"Item not received within the agreed timeframe\", \"requested_by\": \"Customer\", \"date\": null, \"refund_amount\": null}"
+  },
+  {
+   "task_id": "tj-0328",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 707,
+   "completion_tokens": 72,
+   "answer": "{\"coin\": \"BTC\", \"action\": \"sell\", \"amount\": 0.5, \"price_usd\": 3678.95, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": \"2023-02-14T00:00:00Z\"}"
+  },
+  {
+   "task_id": "tj-0328",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 707,
+   "completion_tokens": 71,
+   "answer": "{\"coin\": \"BTC\", \"action\": \"sell\", \"amount\": 0.5, \"price_usd\": 3678.95, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": \"2023-02-14T00:00:00\"}"
+  },
+  {
+   "task_id": "tj-0328",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 707,
+   "completion_tokens": 71,
+   "answer": "{\"coin\": \"BTC\", \"action\": \"sell\", \"amount\": 0.5, \"price_usd\": 3678.95, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": \"2023-02-14T00:00:00\"}"
+  },
+  {
+   "task_id": "tj-0329",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 689,
+   "completion_tokens": 44,
+   "answer": "{\"coin\": \"ETH\", \"action\": \"transfer\", \"amount\": 10, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0329",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 689,
+   "completion_tokens": 44,
+   "answer": "{\"coin\": \"ETH\", \"action\": \"transfer\", \"amount\": 10, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0329",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 689,
+   "completion_tokens": 44,
+   "answer": "{\"coin\": \"ETH\", \"action\": \"transfer\", \"amount\": 10, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0330",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 703,
+   "completion_tokens": 52,
+   "answer": "{\"coin\": \"LTC\", \"action\": \"buy\", \"amount\": 2.34, \"price_usd\": 75.85, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0330",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 703,
+   "completion_tokens": 52,
+   "answer": "{\"coin\": \"LTC\", \"action\": \"buy\", \"amount\": 2.34, \"price_usd\": 75.85, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0330",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 703,
+   "completion_tokens": 52,
+   "answer": "{\"coin\": \"LTC\", \"action\": \"buy\", \"amount\": 2.34, \"price_usd\": 75.85, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0331",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 46,
+   "answer": "{\"coin\": \"XMR\", \"action\": \"transfer\", \"amount\": 0.1, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0331",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 46,
+   "answer": "{\"coin\": \"XMR\", \"action\": \"transfer\", \"amount\": 0.1, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0331",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 46,
+   "answer": "{\"coin\": \"XMR\", \"action\": \"transfer\", \"amount\": 0.1, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0332",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 692,
+   "completion_tokens": 45,
+   "answer": "{\"coin\": \"DASH\", \"action\": \"transfer\", \"amount\": 50, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0332",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 692,
+   "completion_tokens": 45,
+   "answer": "{\"coin\": \"DASH\", \"action\": \"transfer\", \"amount\": 50, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0332",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 692,
+   "completion_tokens": 45,
+   "answer": "{\"coin\": \"DASH\", \"action\": \"transfer\", \"amount\": 50, \"price_usd\": null, \"wallet_from\": null, \"wallet_to\": null, \"timestamp\": null}"
+  },
+  {
+   "task_id": "tj-0333",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 714,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"unknown\", \"origin\": null, \"destination\": \"unknown\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0333",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 714,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"unknown\", \"origin\": null, \"destination\": \"unknown\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0333",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 714,
+   "completion_tokens": 59,
+   "answer": "{\"tracking_number\": \"1Z9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"unknown\", \"origin\": null, \"destination\": \"unknown\", \"status\": \"delivered\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0334",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"87654321\", \"carrier\": null, \"sender\": null, \"receiver\": \"New York\", \"origin\": null, \"destination\": \"Los Angeles\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0334",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"87654321\", \"carrier\": null, \"sender\": null, \"receiver\": \"New York\", \"origin\": null, \"destination\": \"Los Angeles\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0334",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 700,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"87654321\", \"carrier\": null, \"sender\": null, \"receiver\": \"New York\", \"origin\": null, \"destination\": \"Los Angeles\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0335",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"1234\", \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": null, \"destination\": \"Boston\", \"status\": \"In transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0335",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"1234\", \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": null, \"destination\": \"Boston\", \"status\": \"In transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0335",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 696,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"1234\", \"carrier\": null, \"sender\": null, \"receiver\": \"Boston\", \"origin\": null, \"destination\": \"Boston\", \"status\": \"In transit\", \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0336",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane Doe\", \"origin\": null, \"destination\": null, \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0336",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane Doe\", \"origin\": null, \"destination\": null, \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0336",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 55,
+   "answer": "{\"tracking_number\": \"9876543210\", \"carrier\": null, \"sender\": null, \"receiver\": \"Jane Doe\", \"origin\": null, \"destination\": null, \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0337",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 701,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"9876\", \"carrier\": null, \"sender\": null, \"receiver\": \"John Smith\", \"origin\": null, \"destination\": \"New York\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0337",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 701,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"9876\", \"carrier\": null, \"sender\": null, \"receiver\": \"John Smith\", \"origin\": null, \"destination\": \"New York\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0337",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 701,
+   "completion_tokens": 51,
+   "answer": "{\"tracking_number\": \"9876\", \"carrier\": null, \"sender\": null, \"receiver\": \"John Smith\", \"origin\": null, \"destination\": \"New York\", \"status\": null, \"estimated_delivery\": null}"
+  },
+  {
+   "task_id": "tj-0353",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 747,
+   "completion_tokens": 102,
+   "answer": "{\"name\": \"John Doe\", \"email\": \"johndoe@example.com\", \"phone\": \"123-456-7890\", \"skills\": [\"Data Analysis\", \"Machine Learning\", \"Python\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Data Scientist\", \"years\": 2018}, {\"company\": \"Microsoft\", \"role\": \"Software Engineer\", \"years\": 2016}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0353",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 747,
+   "completion_tokens": 102,
+   "answer": "{\"name\": \"John Doe\", \"email\": \"johndoe@example.com\", \"phone\": \"123-456-7890\", \"skills\": [\"Data Analysis\", \"Machine Learning\", \"Python\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Data Scientist\", \"years\": 2018}, {\"company\": \"Microsoft\", \"role\": \"Software Engineer\", \"years\": 2016}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0353",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 747,
+   "completion_tokens": 102,
+   "answer": "{\"name\": \"John Doe\", \"email\": \"johndoe@example.com\", \"phone\": \"123-456-7890\", \"skills\": [\"Data Analysis\", \"Machine Learning\", \"Python\"], \"experience\": [{\"company\": \"Google\", \"role\": \"Data Scientist\", \"years\": 2018}, {\"company\": \"Microsoft\", \"role\": \"Software Engineer\", \"years\": 2016}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0354",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 719,
+   "completion_tokens": 54,
+   "answer": "{\"name\": \"Software Developer\", \"email\": \"xyz@company.com\", \"skills\": [\"Java\", \"SQL\"], \"experience\": [{\"company\": \"XYZ Corp\", \"role\": \"Software Developer\", \"years\": 5}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0354",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 719,
+   "completion_tokens": 54,
+   "answer": "{\"name\": \"Software Developer\", \"email\": \"xyz@company.com\", \"skills\": [\"Java\", \"SQL\"], \"experience\": [{\"company\": \"XYZ Corp\", \"role\": \"Software Developer\", \"years\": 5}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0354",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 719,
+   "completion_tokens": 54,
+   "answer": "{\"name\": \"Software Developer\", \"email\": \"xyz@company.com\", \"skills\": [\"Java\", \"SQL\"], \"experience\": [{\"company\": \"XYZ Corp\", \"role\": \"Software Developer\", \"years\": 5}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0355",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 46,
+   "answer": "{\"name\": \"Recent graduate in Computer Science\", \"email\": null, \"phone\": null, \"skills\": [\"Web Development\", \"JavaScript\", \"CSS\", \"HTML\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0355",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 46,
+   "answer": "{\"name\": \"Recent graduate in Computer Science\", \"email\": null, \"phone\": null, \"skills\": [\"Web Development\", \"JavaScript\", \"CSS\", \"HTML\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0355",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 701,
+   "completion_tokens": 46,
+   "answer": "{\"name\": \"Recent graduate in Computer Science\", \"email\": null, \"phone\": null, \"skills\": [\"Web Development\", \"JavaScript\", \"CSS\", \"HTML\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0356",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 37,
+   "answer": "{\"name\": \"Python Developer\", \"email\": null, \"phone\": null, \"skills\": [\"AI\", \"NLP\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0356",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 37,
+   "answer": "{\"name\": \"Python Developer\", \"email\": null, \"phone\": null, \"skills\": [\"AI\", \"NLP\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0356",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 690,
+   "completion_tokens": 37,
+   "answer": "{\"name\": \"Python Developer\", \"email\": null, \"phone\": null, \"skills\": [\"AI\", \"NLP\"], \"experience\": [], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0357",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 89,
+   "answer": "{\"name\": \"Full Stack Developer\", \"email\": null, \"phone\": \"(123) 456-7890\", \"skills\": [\"Full Stack Developer\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Frontend developer\", \"years\": 5}, {\"company\": \"ABC Corp\", \"role\": \"Backend developer\", \"years\": 5}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0357",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 89,
+   "answer": "{\"name\": \"Full Stack Developer\", \"email\": null, \"phone\": \"(123) 456-7890\", \"skills\": [\"Full Stack Developer\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Frontend developer\", \"years\": 5}, {\"company\": \"ABC Corp\", \"role\": \"Backend developer\", \"years\": 5}], \"education\": null}"
+  },
+  {
+   "task_id": "tj-0357",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 71,
+   "answer": "{\"name\": \"Full Stack Developer\", \"email\": null, \"phone\": \"(123) 456-7890\", \"skills\": [\"Full Stack Developer\"], \"experience\": [{\"company\": \"ABC Corp\", \"role\": \"Frontend and Backend developer\", \"years\": 5}], \"education\": null}"
+  }
+ ],
+ "name": "base-custom-few"
+}
